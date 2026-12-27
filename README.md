@@ -6,7 +6,8 @@ jewelry from Wilmington, North Carolina.
 - **Stack:** Next.js 16 (App Router) · TypeScript · Tailwind CSS v4 · static export (`out/`)
 - **No server needed:** `npm run build` writes plain HTML, CSS, JS and images to `out/`.
   Host it anywhere (Cloudflare Pages, Netlify, GitHub Pages, S3, any static host).
-- **Local only for now:** the live site and domain have not been touched.
+- **Live on GitHub Pages:** <https://aigobuild.github.io/the-hemp-alchemist/> (repo: `aigobuild/the-hemp-alchemist`)
+- **Production domain untouched:** `thehempalchemist.com` still serves the old site until you point DNS at the new host.
 
 ---
 
@@ -152,9 +153,14 @@ The old cream script wordmark (`logo-light.png`) is preserved in `assets/origina
 
 ---
 
-## Going live later (not done yet)
+## Deployment
 
-1. `npm run build`
-2. Upload `out/` to any static host (Cloudflare Pages / Netlify / GitHub Pages / Vercel — build
-   command `npm run build`, output `out`).
-3. Point `thehempalchemist.com` DNS at the new host once she approves the local preview.
+**GitHub Pages (preview, live now):** every push to `main` runs `.github/workflows/deploy.yml`,
+which builds the site with `NEXT_PUBLIC_BASE_PATH=/the-hemp-alchemist` and
+`NEXT_PUBLIC_SITE_URL=https://aigobuild.github.io`, uploads `out/` and deploys it to
+<https://aigobuild.github.io/the-hemp-alchemist/>. The build is basePath-aware: `src/lib/urls.ts`
+prefixes every image, icon and metadata URL, and `next.config.ts` reads `NEXT_PUBLIC_BASE_PATH`.
+
+**Moving to thehempalchemist.com later:** point DNS at any static host (or GitHub Pages custom
+domain) and build with no `NEXT_PUBLIC_*` env vars — links, images, sitemap and OG tags then use
+`https://www.thehempalchemist.com` at the root.
