@@ -1,0 +1,158 @@
+{
+  "bracelets-hand-black": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "bracelets-hand-white": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "cat-anklets": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "cat-bracelets": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "cat-necklaces": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "hero-band": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "holiday-edition": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "merch-oversized-white": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "merch-tank-white": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "merch-tee-sand": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "merch-tee-white": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "product-rose-quartz": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  },
+  "stones-tray": {
+    "width": 2048,
+    "height": 2048,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600,
+      2048
+    ],
+    "ratio": 1.0
+  }
+}

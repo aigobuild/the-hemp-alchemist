@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "preview": "python3 -m http.server 4173 -d out",
+    "images:ai": "python3 scripts/process_ai_images.py --preview",
+    "images:classical": "python3 scripts/enhance_images.py --preview",
+    "brand": "python3 scripts/trace_logo.py && python3 scripts/make_brand_assets.py"
   },
   "dependencies": {
     "next": "16.5.3",
