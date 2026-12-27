@@ -8,6 +8,7 @@ import { StoneGrid } from "@/components/StoneGrid";
 import { Ticker } from "@/components/Ticker";
 import { featuredProduct } from "@/content/products";
 import { site } from "@/content/site";
+import { absoluteUrl } from "@/lib/urls";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -18,7 +19,7 @@ const jsonLd = {
       name: site.name,
       url: site.domain,
       email: site.email,
-      logo: `${site.domain}/brand/icon-512.png`,
+      logo: absoluteUrl("/brand/icon-512.png"),
       sameAs: [site.instagram.url],
       address: {
         "@type": "PostalAddress",
@@ -31,7 +32,8 @@ const jsonLd = {
       "@type": "Product",
       name: `${featuredProduct.name} Bracelet`,
       description: featuredProduct.description,
-      image: `${site.domain}/brand/og-image.jpg`,
+      image: absoluteUrl("/brand/og-image.jpg"),
+      url: absoluteUrl("/bracelets/"),
       brand: { "@type": "Brand", name: site.name },
       material: ["Natural hemp cord", "Rose quartz", "Silver magnetic clasp"],
       offers: {

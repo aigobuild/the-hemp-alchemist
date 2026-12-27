@@ -44,7 +44,7 @@ export function Header() {
 
   return (
     <>
-      <a
+      <Link
         href={site.announcement.href}
         className="announce group relative z-[61] block text-center transition-colors hover:bg-bark-700"
       >
@@ -66,7 +66,7 @@ export function Header() {
             ✦
           </span>
         </span>
-      </a>
+      </Link>
 
       <header className="site-header" data-scrolled={scrolled}>
         <div className="wrap flex h-[4.35rem] items-center justify-between gap-4 lg:h-[4.9rem]">

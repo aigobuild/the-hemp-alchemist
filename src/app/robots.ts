@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { site } from "@/content/site";
+import { SITE_ORIGIN, absoluteUrl } from "@/lib/urls";
 
 export const dynamic = "force-static";
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/" },
-    sitemap: `${site.domain}/sitemap.xml`,
-    host: site.domain,
+    sitemap: absoluteUrl("/sitemap.xml"),
+    host: SITE_ORIGIN,
   };
 }

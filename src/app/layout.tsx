@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 import { site } from "@/content/site";
+import { SITE_ORIGIN, absoluteUrl, asset } from "@/lib/urls";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollReveal";
@@ -25,7 +26,7 @@ const karla = localFont({
   display: "swap",
 });
 
-const SITE_URL = "https://www.thehempalchemist.com";
+const SITE_URL = SITE_ORIGIN;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -52,7 +53,7 @@ export const metadata: Metadata = {
     description: site.description,
     images: [
       {
-        url: "/brand/og-image.jpg",
+        url: absoluteUrl("/brand/og-image.jpg"),
         width: 1200,
         height: 630,
         alt: "The Hemp Alchemist — Earth, knotted with intention.",
@@ -63,11 +64,11 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "The Hemp Alchemist",
     description: site.description,
-    images: ["/brand/og-image.jpg"],
+    images: [absoluteUrl("/brand/og-image.jpg")],
   },
   icons: {
-    icon: [{ url: "/brand/icon-64.png", sizes: "64x64", type: "image/png" }],
-    apple: [{ url: "/brand/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    icon: [{ url: asset("/brand/icon-64.png"), sizes: "64x64", type: "image/png" }],
+    apple: [{ url: asset("/brand/apple-touch-icon.png"), sizes: "180x180", type: "image/png" }],
   },
 };
 

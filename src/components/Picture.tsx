@@ -1,4 +1,5 @@
 import manifest from "@/generated/images.json";
+import { asset } from "@/lib/urls";
 
 type ImageMeta = { width: number; height: number; widths: number[] };
 const images = manifest as Record<string, ImageMeta>;
@@ -19,7 +20,7 @@ type PictureProps = {
 /**
  * Pre-generated responsive AVIF / WebP / JPEG image.
  * All derivatives live in /public/images/{name}-{width}.{ext} and are produced by
- * scripts/process_ai_images.py.
+ * scripts/process_ai_images.py. Paths are prefixed with the deployment base path.
  */
 export function Picture({
   name,
@@ -33,7 +34,7 @@ export function Picture({
   if (!meta) return null;
   const { widths, width, height } = meta;
   const srcSet = (ext: string) =>
-    widths.map((w) => `/images/${name}-${w}.${ext} ${w}w`).join(", ");
+    widths.map((w) => `${asset(`/images/${name}-${w}.${ext}`)} ${w}w`).join(", ");
   const fallbackWidth = widths[Math.min(2, widths.length - 1)];
 
   return (
@@ -41,7 +42,7 @@ export function Picture({
       <source type="image/avif" srcSet={srcSet("avif")} sizes={sizes} />
       <source type="image/webp" srcSet={srcSet("webp")} sizes={sizes} />
       <img
-        src={`/images/${name}-${fallbackWidth}.jpg`}
+        src={asset(`/images/${name}-${fallbackWidth}.jpg`)}
         srcSet={srcSet("jpg")}
         sizes={sizes}
         width={width}
